@@ -1,71 +1,147 @@
-<section class="projects section" id="realisations">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070707">
+  <title>MÉLINA ALVES PORTELA — PORTFOLIO AUDIOVISUEL</title>
 
-    <div class="section-top">
-        <span>02 — MON TRAVAIL</span>
-        <span>EXPAT SUCCESS</span>
-    </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <div class="projects-heading">
-        <h2>
-            Des images qui<br>
-            racontent <em>une histoire.</em>
-        </h2>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <p>
-            Une sélection de mes réalisations audiovisuelles
-            pour Expat Success.
+<body>
+  <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main id="under-stage">
+    <div class="stage-inner">
+      <section class="intro">
+        <p class="eyebrow"><span id="under-role">PORTFOLIO AUDIOVISUEL</span> — <span id="under-city">PARIS · FRANCE</span></p>
+        <h1 id="under-name"><span>MÉLINA</span><span>PORTFOLIO.</span></h1>
+        <p class="intro-copy">
+          Image, montage et création visuelle. Un univers construit autour du regard,
+          du rythme et de l'envie de <strong>raconter des histoires.</strong>
         </p>
+      </section>
+
+      <nav class="tab-list" aria-label="Navigation du portfolio">
+        <button class="tab-row tile tile-one" data-open="presentation"><span class="tile-top"><span class="tab-num">01</span><span class="tab-arrow">↗</span></span><span class="tab-title">Présentation</span><span class="tile-caption">Mon regard, mon univers</span></button>
+        <button class="tab-row tile tile-two" data-open="propose"><span class="tile-top"><span class="tab-num">02</span><span class="tab-arrow">↗</span></span><span class="tab-title">Ce que je propose</span><span class="tile-caption">Image · montage · création</span></button>
+        <button class="tab-row tile tile-three" data-open="projets"><span class="tile-top"><span class="tab-num">03</span><span class="tab-arrow">↗</span></span><span class="tab-title">Projets & vidéos</span><span class="tile-caption">Une sélection de réalisations</span></button>
+        <button class="tab-row tile tile-four" data-open="competences"><span class="tile-top"><span class="tab-num">04</span><span class="tab-arrow">↗</span></span><span class="tab-title">Compétences & outils</span><span class="tile-caption">Mon savoir-faire technique</span></button>
+        <button class="tab-row tile tile-five" data-open="parcours"><span class="tile-top"><span class="tab-num">05</span><span class="tab-arrow">↗</span></span><span class="tab-title">Parcours</span><span class="tile-caption">Expériences et formation</span></button>
+        <button class="tab-row tile tile-six" data-open="contact"><span class="tile-top"><span class="tab-num">06</span><span class="tab-arrow">↗</span></span><span class="tab-title">Contact & alternance</span><span class="tile-caption">Parlons de vos projets</span></button>
+      </nav>
     </div>
 
-    <div class="expat-intro">
-        <span>CLIENT PROJECT — 2026</span>
-        <h3>EXPat SUCCESS<span>.</span></h3>
-        <p>
-            Création de contenus vidéo et réalisation audiovisuelle
-            pour les réseaux sociaux.
-        </p>
+    <footer class="stage-footer">
+      <span id="footer-copy">© 2026 MÉLINA</span>
+      <span id="footer-email">TON ADRESSE E-MAIL</span>
+    </footer>
+  </main>
 
-        <a href="https://www.instagram.com/expatsuccess/"
-           target="_blank">
-            VISITER LE COMPTE INSTAGRAM ↗
-        </a>
+  <canvas id="pierce-canvas" aria-hidden="true"></canvas>
+
+  <button class="fixed-button" id="toggle-open-btn" aria-pressed="false">Tout ouvrir</button>
+  <button class="fixed-button" id="open-editor-btn">Éditer mes infos</button>
+
+  <section class="detail-overlay" id="panel-presentation" role="dialog" aria-modal="true" aria-label="Présentation">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">01 / PRÉSENTATION</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">Qui suis-je ?</h2>
+      <div class="panel-copy">
+        <p>Passionnée par l'image et la création audiovisuelle, j'aime imaginer des contenus qui attirent le regard et transmettent une intention. La prise de vue, le montage et la recherche d'une identité visuelle sont autant de façons de raconter une histoire.</p>
+        <p>Curieuse et motivée, je souhaite continuer à développer mes compétences au contact de projets créatifs et d'équipes qui partagent le goût de l'image.</p>
+      </div>
+      <div class="info-grid">
+        <div><small>Localisation</small><strong id="panel-city">Paris · France</strong></div>
+        <div><small>Domaine</small><strong id="panel-role">Audiovisuel & création</strong></div>
+        <div><small>Recherche</small><strong>Alternance</strong></div>
+      </div>
     </div>
+  </section>
 
-    <div class="instagram-grid">
-
-        <div class="instagram-card">
-            <blockquote class="instagram-media"
-                data-instgrm-permalink="https://www.instagram.com/reel/DfaIYies8Oi/"
-                data-instgrm-version="14">
-            </blockquote>
-        </div>
-
-        <div class="instagram-card">
-            <blockquote class="instagram-media"
-                data-instgrm-permalink="https://www.instagram.com/reel/Da2bhRMNs6s/"
-                data-instgrm-version="14">
-            </blockquote>
-        </div>
-
-        <div class="instagram-card">
-            <blockquote class="instagram-media"
-                data-instgrm-permalink="https://www.instagram.com/reel/DbayQGLsbXT/"
-                data-instgrm-version="14">
-            </blockquote>
-        </div>
-
-        <div class="instagram-card">
-            <blockquote class="instagram-media"
-                data-instgrm-permalink="https://www.instagram.com/reel/DeXURx5s2rB/"
-                data-instgrm-version="14">
-                <script async
-src="https://www.instagram.com/embed.js">
-</script>
-
-<script src="./script.js"></script>
-            </blockquote>
-        </div>
-
+  <section class="detail-overlay" id="panel-propose" role="dialog" aria-modal="true" aria-label="Ce que je propose">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">02 / SAVOIR-FAIRE</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">Ce que je<br>peux apporter.</h2>
+      <div class="service-list">
+        <article class="service"><h3>Montage vidéo</h3><p>Construire un récit, trouver le bon rythme, sélectionner les images et travailler le son pour créer une vidéo cohérente et engageante.</p></article>
+        <article class="service"><h3>Prise de vue</h3><p>Participer à la préparation et à la réalisation de prises de vues, réfléchir au cadrage, à la lumière et à l'intention de chaque image.</p></article>
+        <article class="service"><h3>Création de contenu</h3><p>Imaginer des contenus adaptés aux plateformes sociales, notamment des formats courts, verticaux et dynamiques.</p></article>
+        <article class="service"><h3>Univers visuel</h3><p>Rechercher des références, des ambiances et une cohérence graphique pour donner une identité reconnaissable à un projet.</p></article>
+      </div>
     </div>
+  </section>
 
-</section>
+  <section class="detail-overlay" id="panel-projets" role="dialog" aria-modal="true" aria-label="Projets et vidéos">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">03 / SÉLECTION</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">Projets &<br>vidéos.</h2>
+      <div class="project-grid">
+        <article class="project-card"><small>PROJET 01 / SOCIAL MEDIA</small><div><h3>Expat Success</h3><p>Création de contenus vidéo — intégrer ici le lien de la réalisation.</p></div></article>
+        <article class="project-card"><small>PROJET 02 / VIDÉO</small><div><h3>À découvrir</h3><p>Une réalisation personnelle ou une collaboration à présenter.</p></div></article>
+        <article class="project-card"><small>PROJET 03 / MONTAGE</small><div><h3>À découvrir</h3><p>Un montage, un format court ou une expérimentation visuelle.</p></div></article>
+        <article class="project-card"><small>PROJET 04 / CRÉATION</small><div><h3>À découvrir</h3><p>Une autre facette de ton univers créatif.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-overlay" id="panel-competences" role="dialog" aria-modal="true" aria-label="Compétences et outils">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">04 / COMPÉTENCES & OUTILS</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">Les outils<br>de création.</h2>
+      <div class="skill-groups">
+        <div><h3>Création audiovisuelle</h3><div class="chips"><span>Prise de vue</span><span>Montage vidéo</span><span>Storytelling</span><span>Formats courts</span><span>Réseaux sociaux</span></div></div>
+        <div><h3>Logiciels</h3><div class="chips"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Photoshop</span><span>À compléter</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-overlay" id="panel-parcours" role="dialog" aria-modal="true" aria-label="Parcours">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">05 / PARCOURS</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">Mon parcours.</h2>
+      <div class="timeline">
+        <article class="timeline-item"><h3>Formation</h3><p>Présente ici ta formation actuelle, ton établissement et les apprentissages liés à l'audiovisuel.</p></article>
+        <article class="timeline-item"><h3>Expériences</h3><p>Ajoute tes expériences, projets d'école, collaborations et réalisations personnelles.</p></article>
+        <article class="timeline-item"><h3>Objectif</h3><p>Développer ton expérience en production audiovisuelle, en prise de vue et en montage au sein d'une équipe créative.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-overlay" id="panel-contact" role="dialog" aria-modal="true" aria-label="Contact et alternance">
+    <div class="panel-inner">
+      <div class="panel-top"><span class="panel-label">06 / CONTACT</span><button class="close-panel" data-close>← Retour</button></div>
+      <h2 class="panel-title">On travaille<br>ensemble ?</h2>
+      <div class="contact-box">
+        <small>Pour une opportunité, un projet ou simplement échanger</small>
+        <a class="contact-email" id="panel-email-display" href="mailto:tonadresse@email.com">tonadresse@email.com ↗</a>
+        <p class="contact-note">À la recherche d'une alternance dans l'audiovisuel. N'hésite pas à me contacter pour discuter d'une collaboration ou d'une opportunité.</p>
+      </div>
+    </div>
+  </section>
+
+  <aside id="editor-drawer" aria-label="Modifier les informations">
+    <div>
+      <div class="editor-top"><strong>Modifier mes infos</strong><button id="close-editor-btn" aria-label="Fermer">×</button></div>
+      <form id="editor-form">
+        <div><label for="input-name">Nom / prénom</label><input id="input-name" value="MÉLINA ALVES PORTELA"></div>
+        <div><label for="input-role">Domaine</label><input id="input-role" value="PORTFOLIO AUDIOVISUEL"></div>
+        <div><label for="input-city">Ville / mobilité</label><input id="input-city" value="PARIS · FRANCE"></div>
+        <div><label for="input-email">Adresse e-mail</label><input id="input-email" type="email" placeholder="tonadresse@email.com"></div>
+        <button type="submit">Appliquer les modifications</button>
+      </form>
+    </div>
+    <p class="editor-help">Les informations sont modifiées directement sur cette page. Pense à remplacer les textes provisoires par tes vraies informations.</p>
+  </aside>
+
+  <div id="toast" role="status">Informations mises à jour</div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
